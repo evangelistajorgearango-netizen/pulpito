@@ -228,7 +228,7 @@
         <article class="module-card bg-[#F8F6F1] rounded-2xl p-6 border border-slate-200" data-cat="iglesia">
           <div class="w-10 h-10 rounded-lg bg-[#0F223D] text-[#F3D37A] flex items-center justify-center font-bold mb-4">🎵</div>
           <h3 class="text-lg font-bold text-[#0F223D] mb-2">Música Devocional Integrada</h3>
-          <p class="text-sm text-slate-700 leading-relaxed">Incluye música instrumental de adoración y un acceso rápido discreto dentro de la Biblia para acompañar tu tiempo de lectura y oración sin salir de la Escritura.</p>
+          <p class="text-sm text-slate-700 leading-relaxed">Reproduce tus propias pistas instrumentales de adoración desde tu computador y acompaña tu tiempo de lectura y oración sin salir de la Escritura.</p>
         </article>
 
         <article class="module-card bg-[#F8F6F1] rounded-2xl p-6 border border-slate-200" data-cat="altar">
@@ -241,6 +241,12 @@
           <div class="w-10 h-10 rounded-lg bg-[#0F223D] text-[#F3D37A] flex items-center justify-center font-bold mb-4">🌱</div>
           <h3 class="text-lg font-bold text-[#0F223D] mb-2">Módulo Aprender y Bienvenida</h3>
           <p class="text-sm text-slate-700 leading-relaxed">Espacio formativo para crecer en la preparación homilética y una bienvenida inicial guiada por Salomé pensada para recibir con calidez a cada siervo y sierva de Dios.</p>
+        </article>
+      
+        <article class="module-card bg-[#F8F6F1] rounded-2xl p-6 border border-slate-200" data-cat="altar">
+          <div class="w-10 h-10 rounded-lg bg-[#0F223D] text-[#F3D37A] flex items-center justify-center font-bold mb-4">📅</div>
+          <h3 class="text-lg font-bold text-[#0F223D] mb-2">Agenda del Predicador</h3>
+          <p class="text-sm text-slate-700 leading-relaxed">Organiza tus invitaciones a predicar con fecha, iglesia, ciudad, pastor anfitrión, teléfono de contacto, estado y prédica vinculada, además de un directorio de pastores con respaldo completo.</p>
         </article>
       </div>
     </div>
@@ -352,8 +358,8 @@
         <!-- Contacto directo -->
         <div class="bg-[#0B192E]/90 border border-[#D4A843]/40 rounded-2xl p-6 flex flex-col justify-between">
           <div>
-            <h3 class="font-bold text-lg text-[#F3D37A] mb-2">Contacto del creador</h3>
-            <p class="text-sm text-slate-300 mb-4">Escríbenos directamente indicando si necesitas la versión para computador (Windows) o celular/tablet (Android):</p>
+            <h3 class="font-bold text-lg text-[#F3D37A] mb-2">Contacto oficial de respaldo</h3>
+            <p class="text-sm text-slate-300 mb-4">Disponible exclusivamente para computador con <strong>Windows 10 y Windows 11 (64 bits)</strong>, 100% gratuito y sin internet. Escríbenos para recibir el instalador oficial de <strong>Púlpito PC</strong>.</p>
             <div class="flex items-center justify-between gap-2 bg-white/5 border border-white/15 rounded-xl px-3.5 py-2.5 mb-4">
               <span class="text-sm font-mono text-[#F3D37A] break-all" id="creator-email">evangelistajorgearango@gmail.com</span>
               <button type="button" id="copy-email-btn" class="text-xs font-semibold bg-white/10 hover:bg-white/20 text-white px-3 py-1.5 rounded-lg shrink-0 transition-colors">
@@ -363,7 +369,7 @@
             <p id="copy-feedback" class="text-xs text-emerald-300 h-4 mb-3"></p>
           </div>
           <div class="bg-amber-400/10 border border-[#D4A843]/30 rounded-xl p-4 text-xs sm:text-sm text-slate-200 leading-relaxed">
-            <strong class="text-[#F3D37A]">Sobre las donaciones:</strong> Púlpito es <strong>100% gratuito</strong> y se comparte con todo amor sin obligación alguna. Si te nace apoyar este ministerio con una donación voluntaria, puedes solicitar los datos por interno en el mismo correo.
+            <strong class="text-[#F3D37A]">Sobre las donaciones:</strong> Púlpito es <strong>100% gratuito</strong> y se comparte con todo amor sin obligación alguna. Si te nace apoyar este ministerio con una donación voluntaria, puedes solicitar los datos por interno por interno al solicitar tu enlace.
           </div>
         </div>
 
@@ -377,20 +383,45 @@
           <div>
             <label for="req-device" class="block text-xs font-semibold text-slate-600 mb-1">Equipo donde lo usarás</label>
             <select id="req-device" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:border-[#0F223D]">
-              <option value="Computador Windows (Púlpito PC)">Computador Windows (Púlpito PC)</option>
-              <option value="Celular o Tablet Android">Celular o Tablet Android</option>
-              <option value="Ambos (Windows y Android)">Ambos (Windows y Android)</option>
+              <option value="Púlpito PC — Windows 10 / Windows 11 (64 bits)">Púlpito PC — Windows 10 / Windows 11 (64 bits)</option>
             </select>
           </div>
           <div>
             <label for="req-note" class="block text-xs font-semibold text-slate-600 mb-1">Mensaje o iglesia (opcional)</label>
             <textarea id="req-note" rows="2" placeholder="Ciudad, iglesia o si deseas apoyar por interno..." class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:border-[#0F223D]"></textarea>
           </div>
-          <button type="submit" class="w-full bg-[#D4A843] hover:bg-[#e2b855] text-[#0F223D] font-bold py-2.5 px-4 rounded-xl shadow transition-colors">
-            Solicitar enlace por correo
+          <button type="submit" class="w-full bg-[#16A34A] hover:bg-[#15803D] text-white font-bold py-3 px-4 rounded-xl shadow-md transition-colors flex items-center justify-center gap-2">
+            <span>💬</span>
+            <span>Solicitar descarga por WhatsApp</span>
+          </button>
+          <button type="button" id="email-fallback-btn" class="w-full text-xs font-semibold text-slate-500 hover:text-[#0F223D] py-1 transition-colors">
+            ¿No tienes WhatsApp en este PC? Enviar solicitud por correo
           </button>
           <p id="form-feedback" class="text-xs text-slate-600 text-center min-h-[1rem]"></p>
         </form>
+      </div>
+
+      <!-- Requisitos del sistema -->
+      <div class="mt-6 bg-[#0B192E]/85 border border-white/15 rounded-2xl p-5 sm:p-6">
+        <h3 class="font-bold text-base sm:text-lg text-[#F3D37A] mb-3">Requisitos del sistema (Púlpito PC)</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs sm:text-sm text-slate-200">
+          <div class="bg-white/5 rounded-xl p-3 border border-white/10">
+            <p class="text-[#F3D37A] font-semibold mb-1">Sistema operativo</p>
+            <p>Windows 10 u 11 (64 bits)</p>
+          </div>
+          <div class="bg-white/5 rounded-xl p-3 border border-white/10">
+            <p class="text-[#F3D37A] font-semibold mb-1">Memoria RAM</p>
+            <p>Mínimo 4 GB (8 GB recomendado para proyector)</p>
+          </div>
+          <div class="bg-white/5 rounded-xl p-3 border border-white/10">
+            <p class="text-[#F3D37A] font-semibold mb-1">Procesador y disco</p>
+            <p>Doble núcleo 64 bits • 300 MB libres</p>
+          </div>
+          <div class="bg-white/5 rounded-xl p-3 border border-white/10">
+            <p class="text-[#F3D37A] font-semibold mb-1">Internet</p>
+            <p>No requiere (100% funcional sin conexión)</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -516,25 +547,44 @@
       document.body.removeChild(ta);
     }
 
-    // Formulario de solicitud (abre correo con mensaje listo)
+    // Formulario de solicitud (abre WhatsApp oficial con mensaje listo)
     const reqForm = document.getElementById('request-form');
     const formFeedback = document.getElementById('form-feedback');
+    const emailFallbackBtn = document.getElementById('email-fallback-btn');
+    const waParts = ['57', '314', '660', '2565'];
+
     reqForm.addEventListener('submit', (e) => {
       e.preventDefault();
       const name = document.getElementById('req-name').value.trim();
       const device = document.getElementById('req-device').value;
       const note = document.getElementById('req-note').value.trim();
-      const subject = encodeURIComponent('Solicitud de descarga oficial - Púlpito Sin Fronteras (' + name + ')');
-      const body = encodeURIComponent(
-        'Hola evangelista Jorge Arango, Dios te bendiga.\n\n' +
-        'Soy ' + name + ' y me gustaría solicitar el enlace oficial de descarga de Púlpito Sin Fronteras.\n' +
-        'Equipo: ' + device + '\n' +
-        (note ? 'Mensaje: ' + note + '\n' : '') +
-        '\nQuedo atento a tu respuesta. Muchas gracias.'
+      const msg = encodeURIComponent(
+        '¡Hola! Dios te bendiga. Soy ' + name +
+        (note ? ' (' + note + ')' : '') +
+        ' y quiero solicitar el enlace oficial de descarga de Púlpito Sin Fronteras (' + device + ').'
       );
-      window.location.href = 'mailto:evangelistajorgearango@gmail.com?subject=' + subject + '&body=' + body;
-      formFeedback.textContent = 'Abriendo tu aplicación de correo con la solicitud lista...';
+      const waUrl = 'https://wa.me/' + waParts.join('') + '?text=' + msg;
+      window.open(waUrl, '_blank', 'noopener');
+      formFeedback.textContent = 'Abriendo WhatsApp con tu solicitud lista...';
     });
+
+    if (emailFallbackBtn) {
+      emailFallbackBtn.addEventListener('click', () => {
+        const name = document.getElementById('req-name').value.trim() || 'Visitante';
+        const device = document.getElementById('req-device').value;
+        const note = document.getElementById('req-note').value.trim();
+        const subject = encodeURIComponent('Solicitud de descarga oficial - Púlpito Sin Fronteras (' + name + ')');
+        const body = encodeURIComponent(
+          'Hola evangelista Jorge Arango, Dios te bendiga.\n\n' +
+          'Soy ' + name + ' y me gustaría solicitar el enlace oficial de descarga de Púlpito Sin Fronteras.\n' +
+          'Equipo: ' + device + '\n' +
+          (note ? 'Iglesia / Mensaje: ' + note + '\n' : '') +
+          '\nQuedo atento a tu respuesta. Muchas gracias.'
+        );
+        window.location.href = 'mailto:evangelistajorgearango@gmail.com?subject=' + subject + '&body=' + body;
+        formFeedback.textContent = 'Abriendo tu aplicación de correo con la solicitud lista...';
+      });
+    }
 
     // Filtro de módulos
     const filterBtns = document.querySelectorAll('.filter-btn');
